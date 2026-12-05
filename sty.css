@@ -4,11 +4,11 @@
   box-sizing: border-box;
 }
 body{
-  padding: 16px;
+  padding: 10px;
 }
 .first{
   width: 100%;
-  max-width: 2000px;
+  max-width: 2200px;
   margin: 0 auto;
   padding: 20px;
   font-size: x-large;
