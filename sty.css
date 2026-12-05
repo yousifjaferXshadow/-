@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  padding: 16px;
+}
+.first{
+  width: 100%;
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: x-large;
+}
+h1{
+  text-align: center;
+  font-size: clamb(1.35rem, 2.5vw, 2.1rem);
+  width: 100%;
+}
+p{
+  font-size: clamb(1rem, 1.2vw, 1.125rem);
+}
+.button{
+  text-align: center;
+}
+.button2{
+  padding: 12px 20px;
+  font-size: x-large;
+  margin: 16px 0;
+  cursor: pointer;
+  border-radius: 10px;
+}
